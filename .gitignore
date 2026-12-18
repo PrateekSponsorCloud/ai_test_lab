@@ -1,4 +1,7 @@
-============================================================AI FEATURE TESTING LABGit Ignore Configuration============================================================------------------------------------------------------------1. Environment Variables and Secrets------------------------------------------------------------.env
+============================================================AI FEATURE TESTING LABGit Ignore Configuration============================================================
+
+------------------------------------------------------------1. Environment Variables and Secrets------------------------------------------------------------
+.env
 .env
 .env.*
 !.env.example
@@ -10,23 +13,27 @@ credentials/
 *.key
 *.p12
 *.pfx
-------------------------------------------------------------2. Python Virtual Environments------------------------------------------------------------.venv/
+------------------------------------------------------------2. Python Virtual Environments------------------------------------------------------------
+.venv/
 venv/
 env/
 ENV/
 .python-version.local
-------------------------------------------------------------3. Python Cache and Compiled Files------------------------------------------------------------pycache/
+------------------------------------------------------------3. Python Cache and Compiled Files------------------------------------------------------------
+pycache/
 *.py[cod]
 *$py.class
 *.so
-------------------------------------------------------------4. Python Build and Packaging Artifacts------------------------------------------------------------build/
+------------------------------------------------------------4. Python Build and Packaging Artifacts------------------------------------------------------------
+build/
 dist/
 *.egg-info/
 .eggs/
 *.egg
 wheels/
 pip-wheel-metadata/
-------------------------------------------------------------5. Python Testing, Coverage and Linting------------------------------------------------------------.pytest_cache/
+------------------------------------------------------------5. Python Testing, Coverage and Linting------------------------------------------------------------
+.pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .pytype/
@@ -37,7 +44,8 @@ pip-wheel-metadata/
 .coverage.*
 htmlcov/
 coverage.xml
-------------------------------------------------------------6. Node.js and NPM Dependencies------------------------------------------------------------node_modules/
+------------------------------------------------------------6. Node.js and NPM Dependencies------------------------------------------------------------
+node_modules/
 .npm/
 .npmrc.local
 npm-debug.log*
@@ -46,18 +54,21 @@ yarn-error.log*
 pnpm-debug.log*
 .nyc_output/
 coverage/
-------------------------------------------------------------7. Promptfoo Generated Data------------------------------------------------------------.promptfoo/
+------------------------------------------------------------7. Promptfoo Generated Data------------------------------------------------------------
+.promptfoo/
 promptfoo-output/
 promptfoo-results/
 promptfoo-reports/
 promptfoo-cache/
-------------------------------------------------------------8. LangChain and Langfuse Local Runtime Data------------------------------------------------------------.langchain/
+------------------------------------------------------------8. LangChain and Langfuse Local Runtime Data------------------------------------------------------------
+.langchain/
 .langfuse/
 langchain-cache/
 langfuse-data/
 langfuse-logs/
 traces/
-------------------------------------------------------------9. RAG - Vector Databases and Generated Indexes------------------------------------------------------------vector_store/
+------------------------------------------------------------9. RAG - Vector Databases and Generated Indexes------------------------------------------------------------
+vector_store/
 vector_db/
 vectordb/
 chroma_db/
@@ -71,20 +82,23 @@ embeddings/
 *.db
 *.db-wal
 *.db-shm
-------------------------------------------------------------10. Local AI Models and Model Cache------------------------------------------------------------models/local/
+------------------------------------------------------------10. Local AI Models and Model Cache------------------------------------------------------------
+models/local/
 model_cache/
 .cache/
 .huggingface/
 *.gguf
 *.safetensors
 *.onnx
-------------------------------------------------------------11. Private Documents and Runtime Data------------------------------------------------------------data/private/
+------------------------------------------------------------11. Private Documents and Runtime Data------------------------------------------------------------
+data/private/
 data/uploads/
 data/processed/
 data/generated/
 data/raw/confidential/
 uploads/
-------------------------------------------------------------12. Evaluation and Test Execution Reports------------------------------------------------------------reports/
+------------------------------------------------------------12. Evaluation and Test Execution Reports------------------------------------------------------------
+reports/
 results/
 test-results/
 eval-results/
@@ -93,7 +107,8 @@ ragas-results/
 allure-results/
 allure-report/
 artifacts/
-------------------------------------------------------------13. Docker and Local Infrastructure------------------------------------------------------------docker-compose.override.yml
+------------------------------------------------------------13. Docker and Local Infrastructure------------------------------------------------------------
+docker-compose.override.yml
 docker-compose.override.yaml
 docker-data/
 volumes/
@@ -103,7 +118,8 @@ clickhouse-data/
 minio-data/
 chroma_db/
 chroma_data/
-------------------------------------------------------------14. Logs and Temporary Files------------------------------------------------------------logs/
+------------------------------------------------------------14. Logs and Temporary Files------------------------------------------------------------
+logs/
 *.log
 *.tmp
 *.temp
@@ -112,7 +128,8 @@ chroma_data/
 *.swo
 tmp/
 temp/
-------------------------------------------------------------15. IDE - Local User Settings------------------------------------------------------------.vscode/*
+------------------------------------------------------------15. IDE - Local User Settings------------------------------------------------------------
+.vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
 !.vscode/tasks.json
@@ -122,11 +139,13 @@ temp/
 .cursor/local/
 .history/
 *.code-workspace
-------------------------------------------------------------16. Operating System Generated Files------------------------------------------------------------.DS_Store
+------------------------------------------------------------16. Operating System Generated Files------------------------------------------------------------
+.DS_Store
 .AppleDouble
 .LSOverride
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
-------------------------------------------------------------17. Jupyter Notebook Checkpoints------------------------------------------------------------.ipynb_checkpoints/
+------------------------------------------------------------17. Jupyter Notebook Checkpoints------------------------------------------------------------
+.ipynb_checkpoints/
 ============================================================END OF FILE============================================================
